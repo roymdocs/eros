@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa 78 | Ground Floor & Full Basement — Eros Garden Villas, Charmwood Village</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display, Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FAF8F5',
+                        'stone-warm': '#F2EFE9',
+                        forest: '#14362B',
+                        'forest-dark': '#0D241D',
+                        'forest-light': '#1E4D3E',
+                        gold: '#B8860B',
+                        'gold-bright': '#C59B27',
+                        'gold-light': '#E5C76B',
+                        'gold-pale': '#F7F1DF',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #1F2937;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .forest-gradient {
+            background: linear-gradient(135deg, #0D241D 0%, #14362B 55%, #1C493A 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #C59B27 0%, #E5C76B 50%, #B8860B 100%);
+        }
+        .luxury-shadow {
+            box-shadow: 0 12px 35px -8px rgba(20, 54, 43, 0.08), 0 4px 12px -2px rgba(20, 54, 43, 0.04);
+        }
+        .gold-border-glow {
+            box-shadow: 0 0 0 1px rgba(184, 134, 11, 0.25), 0 12px 32px -6px rgba(184, 134, 11, 0.12);
+        }
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: #FFFFFF !important;
+            }
+            .luxury-shadow, .gold-border-glow {
+                box-shadow: none !important;
+                border: 1px solid #D1D5DB !important;
+            }
+            section, header, footer {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-pale selection:text-forest">
+
+    <!-- TOP EXECUTIVE STICKY BAR (BROKER / SELLER ACTION BAR) -->
+    <div class="sticky top-0 z-40 bg-forest-dark/95 backdrop-blur-md text-white border-b border-gold/30 no-print">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand / Property Tag -->
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-gold-light animate-pulse"></span>
+                <span class="font-serif text-sm sm:text-base font-semibold tracking-wide text-gold-light">VILLA 78 • EROS GARDEN VILLAS</span>
+                <span class="hidden md:inline-block text-xs text-stone-300 border-l border-white/20 pl-2.5">Park Frontage • Surajkund, Faridabad</span>
+            </div>
+
+            <!-- Interactive Quote & Share Controls -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3 w-full sm:w-auto justify-between sm:justify-end">
+                <div class="flex items-center bg-white/10 border border-gold/40 rounded-xl px-3 py-1.5 text-xs sm:text-sm">
+                    <label for="askingPriceInput" class="text-gold-light font-medium mr-2 whitespace-nowrap">
+                        <i class="fa-solid fa-indian-rupee-sign mr-1"></i>Quote:
+                    </label>
+                    <input 
+                        id="askingPriceInput" 
+                        type="text" 
+                        value="Price on Request (Negotiable)" 
+                        placeholder="Enter expected rate..."
+                        class="bg-transparent text-white placeholder-stone-400 focus:outline-none w-36 sm:w-44 font-medium"
+                    />
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button 
+                        onclick="copyWhatsAppPitch()" 
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl gold-gradient text-forest-dark font-semibold text-xs sm:text-sm shadow hover:brightness-105 transition-all cursor-pointer"
+                        title="Copy formatted WhatsApp & Email summary"
+                    >
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Copy Pitch</span>
+                    </button>
+
+                    <button 
+                        onclick="window.print()" 
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/20 font-medium text-xs sm:text-sm transition-all cursor-pointer"
+                        title="Print or Save Brochure as PDF"
+                    >
+                        <i class="fa-solid fa-print"></i>
+                        <span class="hidden sm:inline">Save PDF</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="forest-gradient text-white relative overflow-hidden">
+        <!-- Subtle Decorative Architectural Lines -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-gold-light"></div>
+            <div class="absolute top-20 right-20 w-72 h-72 rounded-full border border-gold-light"></div>
+            <div class="absolute -bottom-32 -left-24 w-96 h-96 rounded-full border border-gold-light"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Column: Headline & Location -->
+                <div class="lg:col-span-8 space-y-6">
+                    <!-- Premium Location Badges -->
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-gold/20 border border-gold-light/50 text-gold-light text-xs font-semibold uppercase tracking-wider">
+                            <i class="fa-solid fa-tree"></i> Direct Park Frontage
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-stone-200 text-xs font-medium">
+                            <i class="fa-solid fa-store text-gold-light"></i> Adjacent to Charmwood Plaza Corner
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-medium">
+                            <i class="fa-solid fa-shield-check"></i> Freehold • Zero Loan
+                        </span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+                        Villa 78: Ground Floor &amp; <span class="text-gold-light italic">Full Independent Basement</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stone-200 max-w-3xl leading-relaxed">
+                        <strong class="text-white">Block 1, Eros Garden Villas, Charmwood Village, Surajkund, Faridabad 121 009</strong> — A solidly built, impeccably maintained residence offering <strong class="text-gold-light">3,350 Sq. Ft.</strong> of combined living and basement space, private front &amp; rear courtyards, ~35 mtr wide internal road frontage, and a 4-member Country Club family membership.
+                    </p>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2 no-print">
+                        <a href="#visual-walkthrough" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl gold-gradient text-forest-dark font-semibold text-sm shadow-lg hover:brightness-105 transition-all">
+                            <i class="fa-solid fa-play-circle"></i>
+                            <span>Watch Video Tours &amp; Photos</span>
+                        </a>
+                        <a href="https://maps.app.goo.gl/FLQkoZy66nQLKusx9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-medium text-sm transition-all">
+                            <i class="fa-solid fa-map-location-dot text-gold-light"></i>
+                            <span>View on Google Maps</span>
+                        </a>
+                        <a href="#adjacent-expansion" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-xl bg-white/5 hover:bg-white/15 text-gold-light border border-gold/40 font-medium text-sm transition-all">
+                            <i class="fa-solid fa-plus-circle"></i>
+                            <span>Plot 77 Basement Add-On</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Quick Highlight Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-white/10 backdrop-blur-md border border-gold/40 rounded-2xl p-6 space-y-5 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                            <div>
+                                <span class="text-xs uppercase tracking-widest text-gold-light font-semibold">Included Lifestyle Privilege</span>
+                                <h2 class="font-serif text-xl font-bold text-white mt-0.5">Country Club Eros Regency</h2>
+                            </div>
+                            <div class="w-11 h-11 rounded-xl bg-gold/20 border border-gold-light/40 flex items-center justify-center text-gold-light text-lg">
+                                <i class="fa-solid fa-crown"></i>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-stone-200 leading-relaxed">
+                            Includes an active <strong class="text-white">Family Club Membership (4 Members)</strong> at Country Club Eros Regency, Surajkund, Faridabad.
+                        </p>
+
+                        <div class="grid grid-cols-2 gap-3 pt-1">
+                            <div class="bg-forest-dark/60 rounded-xl p-3 border border-white/10">
+                                <div class="text-xs text-stone-300">Internal Road</div>
+                                <div class="text-base font-bold text-gold-light mt-0.5">~35 Mtr Free Space</div>
+                            </div>
+                            <div class="bg-forest-dark/60 rounded-xl p-3 border border-white/10">
+                                <div class="text-xs text-stone-300">Car Parking</div>
+                                <div class="text-base font-bold text-gold-light mt-0.5">3 Cars (2 Open + 1 Gate)</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-2 text-xs">
+                            <a href="https://countryclubworld.in/country-club-in-faridabad/" target="_blank" rel="noopener noreferrer" class="text-gold-light hover:underline font-medium inline-flex items-center gap-1">
+                                <span>Explore Club Website</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                            <button onclick="openLightbox('1Gd78ez8wyWWpYiyygMz3GdtEqsW5lvM8', 'Country Club Eros Regency Family Membership', 'Included 4-member family club membership at Country Club Eros Regency, Surajkund, Faridabad.', 'image')" class="text-white/90 hover:text-gold-light underline font-medium cursor-pointer no-print">
+                                View Membership Card
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- KEY METRICS STAT STRIP -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-stone-200/80 text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Plot Area</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">330</div>
+                <div class="text-xs font-medium text-gold mt-0.5">Sq. Yards</div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-stone-200/80 text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Covered Area</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">~2,000</div>
+                <div class="text-xs font-medium text-gold mt-0.5">Sq. Ft.</div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-gold/40 text-center bg-gradient-to-b from-white to-gold-pale/30">
+                <div class="text-xs font-semibold uppercase tracking-wider text-forest">Total Floor Area</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">3,350</div>
+                <div class="text-xs font-medium text-gold mt-0.5">1,750 GF + 1,600 Bsmt</div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-stone-200/80 text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Car Parking</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">3 Cars</div>
+                <div class="text-xs font-medium text-gold mt-0.5">2 Front + 1 Inside Gate</div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-stone-200/80 text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Private Outdoors</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">~870</div>
+                <div class="text-xs font-medium text-gold mt-0.5">280 Front + 590 Rear</div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-4 sm:p-5 luxury-shadow border border-stone-200/80 text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Title &amp; Status</div>
+                <div class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">Freehold</div>
+                <div class="text-xs font-medium text-emerald-700 mt-0.5">No Outstanding Loan</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOOR-BY-FLOOR ARCHITECTURAL BREAKDOWN -->
+    <section id="floor-breakdown" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+        <div class="max-w-3xl mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">Architectural Layout &amp; Exclusive Rights</span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-forest mt-1.5">Floor-by-Floor Residence Breakdown</h2>
+            <p class="text-gray-600 text-sm sm:text-base mt-2 leading-relaxed">
+                Designed with solid original build quality and well-maintained interiors, offering seamless indoor-outdoor living on the Ground Floor paired with a full-footprint, dual-access Basement.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Ground Floor Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 luxury-shadow border border-stone-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-stone-100">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-gold">Level 01 • Main Residence</span>
+                            <h3 class="font-serif text-2xl font-bold text-forest mt-0.5">Villa 78 Ground Floor</h3>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-forest text-gold-light text-sm font-semibold">1,750 Sq. Ft.</span>
+                    </div>
+
+                    <ul class="mt-6 space-y-4 text-sm sm:text-base text-gray-700">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-bed text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">3 Spacious Bedrooms with Attached Baths:</strong> Well-proportioned private suites with ample natural light and ventilation.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-couch text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Expansive Lounge / Drawing, Dining &amp; Kitchen:</strong> Grand entertaining and family living zones with solid original construction quality.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-seedling text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Front Garden (~280 Sq. Ft.) &amp; Dedicated Gate:</strong> Full exclusive rights; equipped with a separate large gate allowing 1 car to be parked securely inside, plus 2 open car parks in front.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-sun text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Spacious Rear Courtyard (~590 Sq. Ft.):</strong> Full exclusive rights—fully covered with security grills and offering excellent space for home gardening or outdoor leisure.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-7 pt-4 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3 no-print">
+                    <a href="https://drive.google.com/drive/folders/18eRFg-RVH97j061WHJKVoY2KQ1XOW6pT?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-gold transition-colors">
+                        <i class="fa-regular fa-folder-open"></i>
+                        <span>78 Ground Floor Photos</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </a>
+                    <span class="text-xs font-medium text-gray-500">
+                        <i class="fa-solid fa-file-contract text-gold mr-1"></i> PID: 1B241TY8
+                    </span>
+                </div>
+            </div>
+
+            <!-- Full Basement Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 luxury-shadow border border-stone-200/80 flex flex-col justify-between">
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-stone-100">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-gold">Level 00 • Dual-Access Lower Level</span>
+                            <h3 class="font-serif text-2xl font-bold text-forest mt-0.5">Full Independent Basement</h3>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-gold-pale text-forest border border-gold/30 text-sm font-semibold">~1,600 Sq. Ft.</span>
+                    </div>
+
+                    <ul class="mt-6 space-y-4 text-sm sm:text-base text-gray-700">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-stairs text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Direct Dual Independent Access:</strong> Accessible via internal stairs built directly in the Ground Floor lounge area AND separate external stairs for independent entry.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-briefcase text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Front Office Area &amp; Large Living Room:</strong> Ready-to-use professional front office zone paired with an expansive central living hall.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-book-open text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Separate Large Study:</strong> Complete with an attached toilet and dedicated area for storage cabinets.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-user-shield text-gold mt-1"></i>
+                            <div>
+                                <strong class="text-forest">Dedicated Servant Quarters:</strong> Self-contained staff room with attached toilet and bath facilities inside the basement.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-7 pt-4 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3">
+                    <span class="text-xs font-medium text-gray-500">
+                        <i class="fa-solid fa-file-contract text-gold mr-1"></i> Separate Title (Wife) • PID: 1BJLLWW1
+                    </span>
+                    <div class="flex items-center gap-4 no-print">
+                        <a href="https://drive.google.com/file/d/1E9uE6J3LJYMzRDMbyojjjr9fq2XsQ6hq/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-gold transition-colors">
+                            <span>ULB Doc</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE BASEMENT TRANSFORMATION SHOWCASE -->
+    <section id="basement-concepts" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+        <div class="bg-stone-warm rounded-3xl p-6 sm:p-10 border border-stone-200/80">
+            <div class="max-w-3xl mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Bespoke Lifestyle Customization</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1.5">Envision Your ~3,000 Sq Ft (Total) Private Basement</h2>
+                <p class="text-gray-600 text-sm sm:text-base mt-2">
+                    Combining Villa 78's ~1,600 sq. ft. full basement with the optional adjacent Plot 77 ~1,900 sq. ft. basement unlocks over 3,000+ sq. ft. of dual-access private lower-level space—ideal for curating world-class lifestyle suites:
+                </p>
+            </div>
+
+            <!-- Interactive Concept Selector Grid with Representative Windowless Basement Photos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="conceptCardsGrid">
+                <!-- Concept 1 -->
+                <div onclick="selectConcept(0)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(0);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border-2 border-gold shadow-md transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/7534555/pexels-photo-7534555.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Executive Home Office / WFH Suite with recessed lighting"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Executive+Home+Office';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            Client-Ready External Entry
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl forest-gradient text-gold-light flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-laptop-file"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Executive Home Office / WFH Suite</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                Leverage the existing front office area, separate large study with attached washroom, recessed architectural LEDs, and external staircase so clients never disturb household privacy.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 2 -->
+                <div onclick="selectConcept(1)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(1);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 hover:border-gold/60 transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Private Basement Home Theater with cove lighting"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Private+Home+Theater';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            Acoustic Cinema Experience
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-film"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Private Home Theater</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                Transform the large central living room into a naturally dark, windowless Dolby Atmos screening lounge with warm ceiling cove lighting and zero daylight glare.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 3 -->
+                <div onclick="selectConcept(2)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(2);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 hover:border-gold/60 transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/261043/pexels-photo-261043.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Basement Game Zone with billiards and warm pendant lighting"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Game+Zone+TT+%26+Billiards';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            All-Weather Recreation Hall
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-table-tennis-paddle-ball"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Game Zone: TT &amp; Billiards</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                Enclosed, climate-controlled clear floor span ideal for a full-size Table Tennis table, Billiards/Pool table, dartboard, and overhead pendant lighting.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 4 -->
+                <div onclick="selectConcept(3)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(3);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 hover:border-gold/60 transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/3201920/pexels-photo-3201920.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Speakeasy Basement Lounge and Bar with warm sconces"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Basement+Lounge+%26+Bar';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            Private Evening Hosting
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-martini-glass-citrus"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Basement Lounge &amp; Bar</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                Create an intimate speakeasy-style lounge and bar lit by warm accent sconces and recessed LEDs, connected via internal stairs from the Ground Floor lounge.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 5 -->
+                <div onclick="selectConcept(4)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(4);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 hover:border-gold/60 transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Indoor Kids Play Zone and Learning Studio with solid walls and recessed lighting"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Kids+Play+Zone+%26+Learning+Hub';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            Safe Indoor Activity &amp; Study
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-shapes"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Kids Play Zone &amp; Learning Hub</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                An enclosed, softly lit indoor play arena with cushioned mats, bookshelves, and bright study desks under warm ceiling cove LEDs—paired with the separate study room.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Concept 6 -->
+                <div onclick="selectConcept(5)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectConcept(5);}" class="concept-card group cursor-pointer bg-white rounded-2xl overflow-hidden border border-stone-200 hover:border-gold/60 transition-all flex flex-col">
+                    <div class="relative aspect-[16/10] bg-stone-900 overflow-hidden">
+                        <img
+                            src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&w=900"
+                            alt="Windowless Private Basement Gym and Wellness Studio with solid walls and overhead lighting"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x500/14362B/E5C76B?text=Private+Gym+%26+Yoga+Studio';"
+                        />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg bg-forest/90 text-gold-light border border-gold-light/30 text-[11px] font-semibold uppercase tracking-wider">
+                            Personal Wellness Sanctuary
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-forest/10 text-forest flex items-center justify-center text-base shrink-0">
+                                    <i class="fa-solid fa-dumbbell"></i>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-forest">Private Gym &amp; Yoga Studio</h3>
+                            </div>
+                            <p class="text-xs sm:text-sm text-gray-600 mt-3 leading-relaxed">
+                                Equip an enclosed boutique gym and yoga studio with full-height backlit wall mirrors, linear LED ceiling lighting, and climate control—complementing your Country Club access.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADJACENT EXPANSION OPPORTUNITY BANNER: PLOT 77 FULL BASEMENT -->
+    <section id="adjacent-expansion" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+        <div class="rounded-3xl gold-border-glow bg-gradient-to-r from-gold-pale via-white to-gold-pale/60 p-6 sm:p-10 relative overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-8 space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full forest-gradient text-gold-light text-xs font-bold uppercase tracking-wider">
+                        <i class="fa-solid fa-star"></i> Rare Adjacent Expansion Opportunity
+                    </div>
+
+                    <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-forest">
+                        Adjacent Plot 77 Full Basement (<span class="text-gold">1,900 Sq. Ft.</span>) Also Available for Sale
+                    </h2>
+
+                    <p class="text-gray-700 text-sm sm:text-base leading-relaxed">
+                        Looking for an ultra-expansive commercial-cum-residential setup, multi-team professional office, or ~3,500 sq. ft. combined lower-level footprint? The immediately adjacent <strong class="text-forest">Plot 77 Full Basement</strong> is also available for acquisition.
+                    </p>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+                        <div class="bg-white/90 rounded-xl p-3 border border-gold/25">
+                            <i class="fa-solid fa-user-tie text-gold mb-1"></i>
+                            <div class="text-xs font-bold text-forest">Manager's Office</div>
+                        </div>
+                        <div class="bg-white/90 rounded-xl p-3 border border-gold/25">
+                            <i class="fa-solid fa-users text-gold mb-1"></i>
+                            <div class="text-xs font-bold text-forest">Staff Workspace</div>
+                        </div>
+                        <div class="bg-white/90 rounded-xl p-3 border border-gold/25">
+                            <i class="fa-solid fa-boxes-stacked text-gold mb-1"></i>
+                            <div class="text-xs font-bold text-forest">Dedicated Storage</div>
+                        </div>
+                        <div class="bg-white/90 rounded-xl p-3 border border-gold/25">
+                            <i class="fa-solid fa-restroom text-gold mb-1"></i>
+                            <div class="text-xs font-bold text-forest">Attached Toilet</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 flex flex-col gap-3 bg-white p-5 rounded-2xl border border-gold/30 shadow-md">
+                    <div class="text-xs font-semibold uppercase tracking-wider text-gray-500">Plot 77 Basement Quick Links</div>
+                    <div class="text-xs text-gray-600">Haryana ULB PID: <strong class="text-forest font-mono">1BWK8TA8</strong></div>
+                    <a href="https://drive.google.com/drive/folders/1buiuT1zVUXcfIWiKRPen0C08cUc3nJsW?usp=drive_link" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl forest-gradient text-white text-sm font-semibold hover:opacity-95 transition-opacity">
+                        <i class="fa-solid fa-images text-gold-light"></i>
+                        <span>View 77 Basement Photos</span>
+                    </a>
+                    <a href="https://drive.google.com/file/d/1zfBilmDdBPIQH0rQRSDGLxFDl_Ahdaet/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-stone-warm hover:bg-stone-200/70 text-forest text-xs font-semibold transition-colors">
+                        <i class="fa-solid fa-file-pdf text-gold"></i>
+                        <span>View 77 Basement ULB Doc</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISUAL WALKTHROUGH: INTERACTIVE PHOTOS & VIDEOS -->
+    <section id="visual-walkthrough" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+            <div class="max-w-2xl">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Curated Media Showcase</span>
+                <h2 class="font-serif text-2xl sm:text-4xl font-bold text-forest mt-1.5">Visual Walkthrough: Videos, Photos &amp; Club Privilege</h2>
+                <p class="text-gray-600 text-sm sm:text-base mt-2 leading-relaxed">
+                    Explore HD video walkthroughs of the Ground Floor lounge/drawing area and Basement, photographs of the grill-covered ~590 sq. ft. Rear Courtyard garden, and Country Club membership credentials. Click any card to inspect full-screen.
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap gap-2 no-print" id="mediaFilterTabs">
+                <button onclick="filterMedia('all', this)" class="media-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-forest text-white shadow-sm transition-all cursor-pointer">
+                    All Media (9)
+                </button>
+                <button onclick="filterMedia('videos', this)" class="media-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-forest border border-stone-200 hover:border-gold transition-all cursor-pointer">
+                    <i class="fa-solid fa-video text-gold mr-1.5"></i>Video Walkthroughs (2)
+                </button>
+                <button onclick="filterMedia('courtyard', this)" class="media-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-forest border border-stone-200 hover:border-gold transition-all cursor-pointer">
+                    <i class="fa-solid fa-seedling text-gold mr-1.5"></i>Rear Courtyard (6)
+                </button>
+                <button onclick="filterMedia('club', this)" class="media-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-forest border border-stone-200 hover:border-gold transition-all cursor-pointer">
+                    <i class="fa-solid fa-crown text-gold mr-1.5"></i>Club Membership (1)
+                </button>
+            </div>
+        </div>
+
+        <!-- Media Cards Grid (Populated via JS for clean fallback & lightbox handling) -->
+        <div id="mediaGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- PHOTO, MAP & OFFICIAL DOCUMENT GALLERY HUB -->
+    <section id="gallery-hub" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Complete Drive Archives &amp; Due-Diligence Hub</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1.5">Full Drive Folders, Location Map &amp; ULB Records</h2>
+                <p class="text-gray-600 text-sm sm:text-base mt-1.5">
+                    Access the complete multi-photo Google Drive folders, exact Google Maps pin, and official Haryana Urban Local Body documents.
+                </p>
+            </div>
+        </div>
+
+        <!-- Photo & Location Cards Grid -->
+        <h3 class="font-serif text-xl font-bold text-forest mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-folder-tree text-gold"></i>
+            <span>Complete Photo Folders &amp; Location Links</span>
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
+            <!-- Link 1: 78 Ground Floor Photos -->
+            <a href="https://drive.google.com/drive/folders/18eRFg-RVH97j061WHJKVoY2KQ1XOW6pT?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-house"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Open Folder <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">Villa 78 Ground Floor Photos</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Interior walkthrough of bedrooms, attached baths, drawing/dining lounge, and kitchen.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    drive.google.com/drive/folders/18eRFg...
+                </div>
+            </a>
+
+            <!-- Link 2: Rear Courtyard Photos -->
+            <a href="https://drive.google.com/drive/folders/1tCCtDBCV0nHweEn8S2qW3wkRxWi1Y8rj?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Open Folder <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">Rear Courtyard Photos (~590 Sq. Ft.)</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Full archive of the exclusive, grill-covered rear courtyard and private garden space.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    drive.google.com/drive/folders/1tCCtD...
+                </div>
+            </a>
+
+            <!-- Link 3: Outside View Photos -->
+            <a href="https://drive.google.com/drive/u/0/folders/1NEVPVQAo2wwdIyc5iD5KRvkDOIEbF1eI" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Open Folder <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">Outside View &amp; Park Frontage Photos</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Exterior elevation, ~280 sq. ft. front garden with large gate, road width &amp; park frontage.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    drive.google.com/drive/u/0/folders/1NEVPV...
+                </div>
+            </a>
+
+            <!-- Link 4: 77 Basement Photos -->
+            <a href="https://drive.google.com/drive/folders/1buiuT1zVUXcfIWiKRPen0C08cUc3nJsW?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-gold text-white flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-door-open"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Open Folder <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">77 Basement Photos (Also Available)</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Photos of the adjacent 1,900 sq. ft. Plot 77 Full Basement (manager's office, staff area &amp; storage).</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    drive.google.com/drive/folders/1buiuT...
+                </div>
+            </a>
+
+            <!-- Link 5: Google Maps Location -->
+            <a href="https://maps.app.goo.gl/FLQkoZy66nQLKusx9" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-800 text-white flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Open Map <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">Exact Location on Google Maps</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Block 1, Eros Garden Villas, Charmwood Village, Surajkund, Faridabad 121 009.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    maps.app.goo.gl/FLQkoZy66nQLKusx9
+                </div>
+            </a>
+
+            <!-- Link 6: Country Club Eros Regency -->
+            <a href="https://countryclubworld.in/country-club-in-faridabad/" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl p-6 luxury-shadow border border-stone-200/80 hover:border-gold transition-all flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-forest text-gold-light flex items-center justify-center text-lg">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <span class="text-xs font-semibold text-gold group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+                            Visit Club <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors">Country Club Eros Regency</h4>
+                    <p class="text-xs text-gray-500 mt-1.5">Included Family Club Membership (4 members) in Surajkund, Faridabad.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-gray-400 truncate">
+                    countryclubworld.in/country-club-in-faridabad/
+                </div>
+            </a>
+        </div>
+
+        <!-- Official Haryana ULB Documents Grid -->
+        <h3 class="font-serif text-xl font-bold text-forest mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-file-shield text-gold"></i>
+            <span>Haryana Urban Local Body (ULB) Official Documents</span>
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- ULB 78 Ground Floor -->
+            <a href="https://drive.google.com/file/d/1UAhezz5sHUKhZ3_fQOiuLQHK2rSdG0lP/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-stone-warm hover:bg-white rounded-2xl p-5 border border-stone-200 hover:border-gold transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-forest text-sm group-hover:text-gold transition-colors">78 Ground Floor ULB Doc</div>
+                        <div class="text-xs text-gray-600 font-mono mt-0.5">PID: 1B241TY8</div>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 group-hover:text-gold"></i>
+            </a>
+
+            <!-- ULB 78 Basement -->
+            <a href="https://drive.google.com/file/d/1E9uE6J3LJYMzRDMbyojjjr9fq2XsQ6hq/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-stone-warm hover:bg-white rounded-2xl p-5 border border-stone-200 hover:border-gold transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-forest text-white flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-forest text-sm group-hover:text-gold transition-colors">78 Basement ULB Doc</div>
+                        <div class="text-xs text-gray-600 font-mono mt-0.5">PID: 1BJLLWW1</div>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 group-hover:text-gold"></i>
+            </a>
+
+            <!-- ULB 77 Basement -->
+            <a href="https://drive.google.com/file/d/1zfBilmDdBPIQH0rQRSDGLxFDl_Ahdaet/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="group bg-stone-warm hover:bg-white rounded-2xl p-5 border border-stone-200 hover:border-gold transition-all flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-gold text-white flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <div>
+                        <div class="font-bold text-forest text-sm group-hover:text-gold transition-colors">77 Basement ULB Doc</div>
+                        <div class="text-xs text-gray-600 font-mono mt-0.5">PID: 1BWK8TA8</div>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-gray-400 group-hover:text-gold"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- BUYER TRANSPARENCY, OWNERSHIP & UTILITIES GRID -->
+    <section id="due-diligence" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="max-w-3xl mb-8">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">Complete Buyer Transparency</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1.5">Ownership Structure, Utilities &amp; Maintenance</h2>
+            <p class="text-gray-600 text-sm sm:text-base mt-1.5">
+                Clear, verified legal and operational disclosures for seamless buyer due diligence.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Ownership & Title Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 luxury-shadow border border-stone-200/80">
+                <div class="flex items-center gap-3 pb-4 border-b border-stone-100">
+                    <div class="w-10 h-10 rounded-xl bg-forest text-gold-light flex items-center justify-center">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest">Title, Ownership &amp; Building Structure</h3>
+                </div>
+
+                <dl class="mt-5 space-y-3.5 text-sm">
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Property Tenure &amp; Loan</dt>
+                        <dd class="font-bold text-emerald-700">Freehold • No Outstanding Loan</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Title Structure</dt>
+                        <dd class="font-semibold text-forest sm:text-right">Separate Titles for Ground Floor &amp; Basement</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Ground Floor Owners (3)</dt>
+                        <dd class="font-semibold text-gray-800 sm:text-right">Husband, Wife &amp; Son</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Basement Owner (1)</dt>
+                        <dd class="font-semibold text-gray-800 sm:text-right">Wife (Sole Title)</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Upper Floors Ownership</dt>
+                        <dd class="text-gray-700 sm:text-right">1st Floor: Other Owner | 2nd Floor &amp; Terrace: Other Owner</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pt-1">
+                        <dt class="text-gray-500 font-medium">Planned Selling Timeline</dt>
+                        <dd class="font-semibold text-forest">1 – 2 Years</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <!-- Utilities & Maintenance Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 luxury-shadow border border-stone-200/80">
+                <div class="flex items-center gap-3 pb-4 border-b border-stone-100">
+                    <div class="w-10 h-10 rounded-xl bg-forest text-gold-light flex items-center justify-center">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest">Utilities, Power &amp; RWA Maintenance</h3>
+                </div>
+
+                <dl class="mt-5 space-y-3.5 text-sm">
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Water Supply</dt>
+                        <dd class="font-semibold text-gray-800 sm:text-right">Municipal Supplies (Billed via RWA Maintenance)</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Electricity Supply</dt>
+                        <dd class="font-semibold text-gray-800 sm:text-right">Dakshin Haryana Bijli Vitran Nigam (DHBVN)</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Power Backup</dt>
+                        <dd class="text-gray-700 sm:text-right">Rare power failure — simple inverter sufficient (no generator)</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Ground Floor RWA Maint.</dt>
+                        <dd class="font-bold text-forest sm:text-right">₹13,420 per Quarter</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 py-1.5 border-b border-stone-100">
+                        <dt class="text-gray-500 font-medium">Basement RWA Maint.</dt>
+                        <dd class="font-bold text-forest sm:text-right">₹3,282 per Quarter</dd>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between gap-1 pt-1">
+                        <dt class="text-gray-500 font-medium">Build Quality</dt>
+                        <dd class="font-semibold text-emerald-700 sm:text-right">Solid Original Build Quality • Well Maintained</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXECUTIVE FOOTER -->
+    <footer class="forest-gradient text-stone-300 py-10 border-t border-gold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+            <div>
+                <div class="font-serif text-lg font-bold text-white">Villa 78 • Block 1, Eros Garden Villas</div>
+                <p class="text-stone-400 mt-0.5">Charmwood Village, Surajkund, Faridabad 121 009 • Park Frontage &amp; Charmwood Plaza Corner</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 no-print">
+                <a href="https://maps.app.goo.gl/FLQkoZy66nQLKusx9" target="_blank" rel="noopener noreferrer" class="text-gold-light hover:underline">
+                    <i class="fa-solid fa-location-dot mr-1"></i>Google Maps
+                </a>
+                <button onclick="copyWhatsAppPitch()" class="text-gold-light hover:underline cursor-pointer">
+                    <i class="fa-brands fa-whatsapp mr-1"></i>Copy Summary
+                </button>
+                <button onclick="window.print()" class="text-gold-light hover:underline cursor-pointer">
+                    <i class="fa-solid fa-print mr-1"></i>Print Brochure
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MEDIA LIGHTBOX MODAL -->
+    <div id="mediaLightbox" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 no-print" onclick="closeLightboxOnBackdrop(event)">
+        <div class="bg-ivory rounded-2xl max-w-5xl w-full overflow-hidden shadow-2xl border border-gold/40 flex flex-col max-h-[92vh]">
+            <!-- Modal Header -->
+            <div class="forest-gradient text-white px-5 py-4 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3 min-w-0">
+                    <span id="lightboxBadge" class="px-2.5 py-1 rounded-lg bg-gold/20 border border-gold-light/40 text-gold-light text-xs font-semibold uppercase tracking-wider shrink-0">
+                        Preview
+                    </span>
+                    <h3 id="lightboxTitle" class="font-serif text-base sm:text-lg font-bold truncate">Media Preview</h3>
+                </div>
+                <button onclick="closeLightbox()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors shrink-0 cursor-pointer" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <!-- Modal Embedded Player / Viewer -->
+            <div class="relative w-full bg-stone-900 aspect-video max-h-[64vh]">
+                <iframe id="lightboxIframe" src="" class="w-full h-full border-0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+            </div>
+
+            <!-- Modal Footer & Direct Drive Action -->
+            <div class="p-4 sm:px-6 sm:py-4 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t border-stone-200">
+                <p id="lightboxDesc" class="text-xs sm:text-sm text-gray-600"></p>
+                <a id="lightboxDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl forest-gradient text-white text-xs sm:text-sm font-semibold hover:opacity-95 transition-opacity shrink-0">
+                    <i class="fa-brands fa-google-drive text-gold-light"></i>
+                    <span>Open Full Size in Drive</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toastBanner" class="fixed bottom-6 right-6 z-50 hidden transform transition-all duration-300 no-print">
+        <div class="forest-gradient text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-gold/50 flex items-center gap-3 text-sm font-medium">
+            <i class="fa-solid fa-circle-check text-gold-light text-lg"></i>
+            <span id="toastMessage">Summary copied to clipboard!</span>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT: MEDIA GALLERY, LIGHTBOX, INTERACTIVE CARDS & SHARING -->
+    <script>
+        const mediaCatalog = [
+            // Video Walkthroughs
+            {
+                id: '1oNsFofuOccXUgtjawl37ilfvAM6ojCeo',
+                category: 'videos',
+                type: 'video',
+                badge: 'Video Walkthrough',
+                title: '78 Ground Floor — Entrance, Lounge & Drawing',
+                description: 'Video walkthrough showcasing the Ground Floor entrance, spacious lounge, and drawing area.',
+                filename: 'lounge drawing.mp4'
+            },
+            {
+                id: '1vZxb8vw-Xp01y-_b2T1XbLH6VaSGUAkv',
+                category: 'videos',
+                type: 'video',
+                badge: 'Video Walkthrough',
+                title: '78 Front Lobby & Full Basement Walkthrough',
+                description: 'Video tour covering the front lobby access and expansive ~1,600 sq. ft. full basement spaces.',
+                filename: '78 basement.mp4'
+            },
+            // Rear Courtyard Photos (~590 sq. ft. grill-covered garden space)
+            {
+                id: '18ZM4zQAIz7xvEWaxl-ZZMv-azpKzo6kF',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Multi-Angle Panorama Collage',
+                description: 'Panoramic collage illustrating the depth, security grill enclosure, and lush garden layout of the ~590 sq. ft. rear courtyard.',
+                filename: '20170619_065951_HDR-COLLAGE.jpg'
+            },
+            {
+                id: '1KYEamU15WHB5nDt75NzUFy_2p6M9V9KA',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Lush Garden — View 1',
+                description: 'Sunlit greenery and landscaped planter space inside the private rear courtyard.',
+                filename: '20170619_065951_HDR.jpg'
+            },
+            {
+                id: '1H8XqfSiIlIY4k__95MVWVNgH89UsaBea',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Grill Enclosure — View 2',
+                description: 'Covered grill security enclosure offering worry-free outdoor living and home gardening.',
+                filename: 'IMG_20180428_071552.jpg'
+            },
+            {
+                id: '1ynxxQHkYsMIGN0U4GqOFJwZ8DomyPTSg',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Garden Space — View 3',
+                description: 'Private rear outdoor area with full Ground Floor ownership rights.',
+                filename: 'IMG_20180526_090736.jpg'
+            },
+            {
+                id: '1WO6tkSBt_bQ-_ykBXWOwwWThiae-PY2U',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Open-Air Span — View 4',
+                description: 'Expansive width and ventilation of the ~590 sq. ft. rear courtyard.',
+                filename: 'IMG_20180812_073431.jpg'
+            },
+            {
+                id: '1ZwiQ86GKRy229G5IGu745iPHzZzFr1DG',
+                category: 'courtyard',
+                type: 'image',
+                badge: 'Rear Courtyard',
+                title: 'Rear Courtyard Seating & Greenery — View 5',
+                description: 'Exclusive ~590 sq. ft. rear courtyard—fully covered with grills and ideal for outdoor relaxation.',
+                filename: 'IMG_20210519_135214.jpg'
+            },
+            // Country Club Membership
+            {
+                id: '1Gd78ez8wyWWpYiyygMz3GdtEqsW5lvM8',
+                category: 'club',
+                type: 'image',
+                badge: 'Club Membership',
+                title: 'Country Club Eros Regency Family Membership',
+                description: 'Included 4-member family club membership at Country Club Eros Regency, Surajkund, Faridabad.',
+                filename: 'country club membership.jpeg'
+            }
+        ];
+
+        function renderMediaGallery(filter = 'all') {
+            const grid = document.getElementById('mediaGrid');
+            if (!grid) return;
+
+            const items = filter === 'all'
+                ? mediaCatalog
+                : mediaCatalog.filter(item => item.category === filter);
+
+            grid.innerHTML = items.map(item => {
+                const thumbUrl = `https://drive.google.com/thumbnail?id=${item.id}&sz=w1200`;
+                const previewUrl = `https://drive.google.com/file/d/${item.id}/preview`;
+                const isVideo = item.type === 'video';
+                const safeTitle = item.title.replace(/'/g, "\\'");
+                const safeDesc = item.description.replace(/'/g, "\\'");
+
+                return `
+                <div onclick="openLightbox('${item.id}', '${safeTitle}', '${safeDesc}', '${item.type}')"
+                     class="group bg-white rounded-2xl overflow-hidden luxury-shadow border border-stone-200/80 hover:border-gold transition-all cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <!-- Media Visual Container -->
+                        <div class="relative aspect-video bg-stone-900 overflow-hidden">
+                            <img
+                                src="${thumbUrl}"
+                                alt="${item.title}"
+                                loading="lazy"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            />
+                            <!-- Graceful Iframe / Drive Fallback if thumbnail is blocked -->
+                            <div class="hidden w-full h-full relative bg-forest-dark flex flex-col items-center justify-center text-white p-4 text-center">
+                                <iframe src="${previewUrl}" class="absolute inset-0 w-full h-full border-0 pointer-events-none opacity-85" loading="lazy"></iframe>
+                                <div class="relative z-10 bg-forest/90 px-3 py-1.5 rounded-lg border border-gold/40 text-xs font-medium">
+                                    <i class="fa-brands fa-google-drive text-gold-light mr-1.5"></i>Click to Launch Preview
+                                </div>
+                            </div>
+
+                            <!-- Subtle Dark Overlay & Play/Expand Indicator -->
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+
+                            <!-- Top Badge -->
+                            <div class="absolute top-3 left-3">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg ${isVideo ? 'bg-gold text-forest-dark font-bold' : 'bg-forest/90 text-gold-light border border-gold-light/30 font-semibold'} text-[11px] uppercase tracking-wider shadow">
+                                    <i class="fa-solid ${isVideo ? 'fa-play' : (item.category === 'club' ? 'fa-crown' : 'fa-camera')}"></i>
+                                    ${item.badge}
+                                </span>
+                            </div>
+
+                            <!-- Center Play / Zoom Button -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-12 h-12 rounded-full ${isVideo ? 'gold-gradient text-forest-dark' : 'bg-white/90 text-forest'} flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid ${isVideo ? 'fa-play ml-0.5' : 'fa-expand'} text-base"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card Text Content -->
+                        <div class="p-5">
+                            <h3 class="font-serif text-lg font-bold text-forest group-hover:text-gold transition-colors leading-snug">
+                                ${item.title}
+                            </h3>
+                            <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">
+                                ${item.description}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-5 py-3 bg-stone-warm/60 border-t border-stone-100 flex items-center justify-between text-xs">
+                        <span class="text-gray-500 font-mono truncate max-w-[65%]">${item.filename}</span>
+                        <span class="font-semibold text-forest group-hover:text-gold transition-colors flex items-center gap-1">
+                            ${isVideo ? 'Play Video' : 'Inspect'} <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </span>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function filterMedia(category, btnElement) {
+            document.querySelectorAll('.media-tab').forEach(tab => {
+                tab.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+                tab.classList.add('bg-white', 'text-forest', 'border', 'border-stone-200');
+            });
+            btnElement.classList.remove('bg-white', 'text-forest', 'border', 'border-stone-200');
+            btnElement.classList.add('bg-forest', 'text-white', 'shadow-sm');
+
+            renderMediaGallery(category);
+        }
+
+        function selectConcept(index) {
+            const cards = document.querySelectorAll('.concept-card');
+            cards.forEach((card, idx) => {
+                if (idx === index) {
+                    card.classList.remove('border', 'border-stone-200');
+                    card.classList.add('border-2', 'border-gold', 'shadow-md');
+                } else {
+                    card.classList.remove('border-2', 'border-gold', 'shadow-md');
+                    card.classList.add('border', 'border-stone-200');
+                }
+            });
+        }
+
+        function openLightbox(fileId, title, description, type) {
+            const modal = document.getElementById('mediaLightbox');
+            const iframe = document.getElementById('lightboxIframe');
+            const titleEl = document.getElementById('lightboxTitle');
+            const descEl = document.getElementById('lightboxDesc');
+            const badgeEl = document.getElementById('lightboxBadge');
+            const driveLink = document.getElementById('lightboxDriveLink');
+
+            titleEl.textContent = title;
+            descEl.textContent = description;
+            badgeEl.textContent = type === 'video' ? 'HD Video Walkthrough' : 'High-Res Preview';
+            iframe.src = `https://drive.google.com/file/d/${fileId}/preview`;
+            driveLink.href = `https://drive.google.com/file/d/${fileId}/view?usp=drivesdk`;
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('mediaLightbox');
+            const iframe = document.getElementById('lightboxIframe');
+            modal.classList.add('hidden');
+            iframe.src = '';
+            document.body.style.overflow = '';
+        }
+
+        function closeLightboxOnBackdrop(event) {
+            if (event.target.id === 'mediaLightbox') {
+                closeLightbox();
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        function showToast(message) {
+            const banner = document.getElementById('toastBanner');
+            const msgEl = document.getElementById('toastMessage');
+            msgEl.textContent = message;
+            banner.classList.remove('hidden');
+            setTimeout(() => {
+                banner.classList.add('hidden');
+            }, 3400);
+        }
+
+        function copyWhatsAppPitch() {
+            const priceInput = document.getElementById('askingPriceInput');
+            const priceValue = priceInput && priceInput.value.trim() ? priceInput.value.trim() : 'Price on Request';
+
+            const summaryText = `🏡 *EXCLUSIVE RESALE: VILLA 78 (GROUND FLOOR + FULL BASEMENT)*
+📍 *Address:* Block 1, Eros Garden Villas, Charmwood Village, Surajkund, Faridabad 121 009
+🌳 *Prime Highlights:* Direct Park Frontage | Adjacent to Charmwood Plaza Corner | ~35 Mtr Free Internal Road Space
+
+📐 *Dimensions & Capacity:*
+• *Plot Area:* 330 Sq. Yards | *Covered Area:* ~2,000 Sq. Ft.
+• *Total Floor Area:* 3,350 Sq. Ft. (1,750 Sq. Ft. Ground Floor + ~1,600 Sq. Ft. Full Basement)
+• *Parking:* 3 Cars (2 Open in front + 1 inside Front Garden via separate large gate)
+
+✨ *Layout & Lifestyle:*
+• *Ground Floor (1,750 sft):* 3 Bedrooms with attached baths, large lounge/drawing, dining, kitchen + Full rights to Front Garden (~280 sft w/ separate large gate) & Rear Courtyard (~590 sft, fully covered with grills—great gardening space).
+• *Full Basement (~1,600 sft):* Direct internal stairs (built in lounge area) & external staircase access; Front office area, large living room, separate large study (w/ toilet & cabinets), plus servant quarters w/ toilet/bath.
+• *Club Membership:* Includes Family Club Membership (4 Members) at Country Club Eros Regency, Surajkund.
+
+➕ *Optional Add-On Available:* Adjacent *Plot 77 Full Basement (1,900 Sq. Ft.)* with Manager's office, staff space, storage & toilet is ALSO available for sale!
+
+💰 *Market Rate Expectation:* ${priceValue}
+📋 *Legal & Maintenance:* Freehold, Clear Title, No Loan | RWA Maint: ₹13,420/qtr (GF) & ₹3,282/qtr (Bsmt) | PIDs: 1B241TY8 (78 GF), 1BJLLWW1 (78 Bsmt), 1BWK8TA8 (77 Bsmt)
+
+🎥 *Video Walkthroughs:*
+• Lounge & Drawing Video Tour: https://drive.google.com/file/d/1oNsFofuOccXUgtjawl37ilfvAM6ojCeo/view?usp=drivesdk
+• Front Lobby & Basement Video Tour: https://drive.google.com/file/d/1vZxb8vw-Xp01y-_b2T1XbLH6VaSGUAkv/view?usp=drivesdk
+
+📸 *Photo Folders & Location Map:*
+• Google Map: https://maps.app.goo.gl/FLQkoZy66nQLKusx9
+• 78 Ground Floor Photos: https://drive.google.com/drive/folders/18eRFg-RVH97j061WHJKVoY2KQ1XOW6pT?usp=drive_link
+• Rear Courtyard Photos: https://drive.google.com/drive/folders/1tCCtDBCV0nHweEn8S2qW3wkRxWi1Y8rj?usp=drive_link
+• Outside View Photos: https://drive.google.com/drive/u/0/folders/1NEVPVQAo2wwdIyc5iD5KRvkDOIEbF1eI
+• 77 Basement Photos: https://drive.google.com/drive/folders/1buiuT1zVUXcfIWiKRPen0C08cUc3nJsW?usp=drive_link`;
+
+            const fallbackCopy = () => {
+                const textArea = document.createElement('textarea');
+                textArea.value = summaryText;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                document.body.appendChild(textArea);
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Formatted WhatsApp & Email pitch copied!');
+                } catch (err) {
+                    showToast('Could not copy automatically. Please copy manually.');
+                }
+                document.body.removeChild(textArea);
+            };
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(summaryText)
+                    .then(() => showToast('Formatted WhatsApp & Email pitch copied!'))
+                    .catch(fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        }
+
+        // Initialize media gallery on load
+        document.addEventListener('DOMContentLoaded', () => {
+            renderMediaGallery('all');
+        });
+    </script>
+</body>
+</html>
